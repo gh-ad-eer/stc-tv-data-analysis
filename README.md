@@ -82,5 +82,10 @@ A bar chart highlighting the comparison of total record counts between Movies an
 | **PAW Patrol (Pup Pup Boogie...)** | 1 | 4 | 1,334 | 283 |
 
 ---
+## 📬 **Contact**
 
+* **Name:** Ghadeer Al-Shahrani
+* **LinkedIn:** [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ghadeer-al-shahrani)
+* **Email:** [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:Ghadeer.999999999@gmail.com)
+* **GitHub:** [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/gh-ad-eer)
 
