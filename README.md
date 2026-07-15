@@ -83,7 +83,4 @@ A bar chart highlighting the comparison of total record counts between Movies an
 
 ---
 
-## 🏃‍♂️ **How to Run the Project**
-1. Clone the repository:
-   ```bash
-   git clone [https://github.com/gh-ad-eer/stc-tv-data-analysis.git](https://github.com/gh-ad-eer/stc-tv-data-analysis.git)
+
