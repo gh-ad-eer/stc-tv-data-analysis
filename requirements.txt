@@ -1,0 +1,7 @@
+requirements:
+pandas
+numpy
+matplotlib
+seaborn
+openpyxl
+pyxlsb
